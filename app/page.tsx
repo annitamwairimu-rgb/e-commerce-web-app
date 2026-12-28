@@ -1,5 +1,5 @@
-import { Shop } from '@/components/store/shop'
+import { Storefront } from '@/components/aether/storefront'
 
 export default function Page() {
-  return <Shop />
+  return <Storefront />
 }

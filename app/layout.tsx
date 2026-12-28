@@ -7,9 +7,9 @@ const _geistSans = Geist({ subsets: ['latin'] })
 const _geistMono = Geist_Mono({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Arc Hub — One cable for your entire desk',
+  title: 'Arc Hub — Thunderbolt 4 Dock',
   description:
-    'Arc Hub is a 10-port Thunderbolt dock machined from a single block of anodized aluminum. 96W charging, 40Gb/s, one cable.',
+    'Arc Hub: ten ports machined from a single block of aluminum. 96W charging, 40Gb/s, dual 6K displays. One cable for your entire desk. $199.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light',
-  themeColor: '#e6e8eb',
+  colorScheme: 'dark',
+  themeColor: '#0d0f12',
 }
 
 export default function RootLayout({
