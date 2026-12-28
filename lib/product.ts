@@ -2,7 +2,7 @@ export type FinishId = 'silver' | 'graphite'
 
 export const product = {
   name: 'Arc Hub',
-  tagline: 'One cable. Your entire desk.',
+  tagline: 'Welcome to My Store',
   price: 199,
   finishes: [
     { id: 'silver', label: 'Silver', swatch: 'bg-[#d9dce0]', image: '/images/arc-silver.png' },
